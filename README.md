@@ -1,4 +1,4 @@
-# Scrubbed Text Collector
+# Text Collector
 
 These instructions will walk you through collecting and filtering your texts on your own computer. Claude, ChatGPT, Muse, or Grok can search the archive you approve.
 
@@ -13,7 +13,7 @@ This README is instructions for humans. The [PLAYBOOK](PLAYBOOK.md) is instructi
 
 ## Home Server
 
-Your scrubbed text collector is only working while your computer is on. Therefore, it is best to go through this setup on a computer that you can leave on. If the computer gets turned off, then text collection and scrubbing gets turned off, which means your agent is temporarily blind to your latest texts until your computer is turned back on.
+Your text collector is only working while your computer is on. Therefore, it is best to go through this setup on a computer that you can leave on. If the computer gets turned off, then text collection and scrubbing gets turned off, which means your agent is temporarily blind to your latest texts until your computer is turned back on.
 
 ## Get Started
 
@@ -21,9 +21,9 @@ Your scrubbed text collector is only working while your computer is on. Therefor
 2. Paste this prompt for your agent:
 
    ```text
-   Create a folder called scrubbed-text-collector and use it as the working
+   Create a folder called text-collector and use it as the working
    directory for this setup. Follow the playbook at
-   https://github.com/hanster1/scrubbed-text-collector/blob/main/PLAYBOOK.md
+   https://github.com/hanster1/text-collector/blob/main/PLAYBOOK.md
    to set up a scrubbed text archive on this computer. Walk me through the
    choices and handle the setup steps you can.
    ```
