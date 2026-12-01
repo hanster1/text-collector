@@ -1,4 +1,4 @@
-# Scrubbed Text Collector playbook
+# Text Collector playbook
 
 You are setting up a searchable text archive on the user's computer. Collect the available history into private `collected-texts`, apply the filter the user chooses, and release approved files to `scrubbed-texts`. Verify that each answering assistant can search the approved archive, cite its files, and pick up later updates.
 
@@ -93,6 +93,6 @@ Call the setup complete once you have verified the filter, restart recovery, and
 
 ## 9. Report setup problems
 
-If the user approved automatic reports in step 1, submit qualifying issues as they arise. Report failed steps, unclear instructions, and workarounds that could help the next user. Check [existing issues](https://github.com/hanster1/scrubbed-text-collector/issues) and skip duplicates.
+If the user approved automatic reports in step 1, submit qualifying issues as they arise. Report failed steps, unclear instructions, and workarounds that could help the next user. Check [existing issues](https://github.com/hanster1/text-collector/issues) and skip duplicates.
 
 Include the playbook step, relevant versions, expected and actual behavior, and a synthetic reproduction or workaround when available. Sanitize the report locally. Before posting, verify that it contains only technical details safe to share publicly. Keep messages, transcripts, private links, logs, account identifiers, and credentials out of the issue. If you lack permission, cannot safely sanitize the report, or cannot submit it, keep it local and continue setup.
